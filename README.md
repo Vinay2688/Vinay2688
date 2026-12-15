@@ -1,6 +1,6 @@
 # Vinay Matroju
 
-Master's student in Computer Science at the University of Cincinnati, graduating April 2027. I build software across cloud, data and AI. Open to software engineering roles, available from January 2027.
+Master's student in Computer Science at the University of Cincinnati, graduating April 2027. I build software across cloud, data and AI. Open to software engineering roles.
 
 ## Selected projects
 - [Fault-Tolerant Event Processing System](https://github.com/Vinay2688/fault-tolerant-event-processor): Spring Boot, MySQL and Redis Streams service with a transactional outbox, idempotent consumers, retries with dead-letter and replay, rate limiting, and buffering during a database outage.
